@@ -279,6 +279,8 @@ https://srs.iyb983.cn/video/CYS/index.m3u8
 https://srs.iyb983.cn/video/ybtv1/index.m3u8
 #EXTINF:-1 tvg-name="YBTV-2 汉语综合频道" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/YBTV-2%E6%B1%89%E8%AF%AD.png" group-title="연변방송",YBTV-2
 https://srs.iyb983.cn/video/ybtv2/index.m3u8
+#EXTINF:-1 tvg-name="문무 제5회 26/11/28" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52223.jpg" group-title="드라마(다시보기)",문무 제5회 26/11/28
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/문무_제5회 26_11_28.m3u8
 #EXTINF:-1 tvg-name="라이어 제9회 26/11/28" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52241.jpg" group-title="드라마(다시보기)",라이어 제9회 26/11/28
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/라이어_제9회 26_11_28.m3u8
 #EXTINF:-1 tvg-name="굿파트너2 제3회 26/11/27" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52226.jpg" group-title="드라마(다시보기)",굿파트너2 제3회 26/11/27
@@ -315,8 +317,6 @@ https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/유일무이 로
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/밑도 끝도 없이, 너다_제10회 26_11_22.m3u8
 #EXTINF:-1 tvg-name="파이널 테이블 제10회 26/11/22" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52165.jpg" group-title="드라마(다시보기)",파이널 테이블 제10회 26/11/22
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/파이널 테이블_제10회 26_11_22.m3u8
-#EXTINF:-1 tvg-name="문무 제4회 26/11/22" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52223.jpg" group-title="드라마(다시보기)",문무 제4회 26/11/22
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/문무_제4회 26_11_22.m3u8
 #EXTINF:-1 tvg-name="100일의 거짓말 제14회 26/11/22" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52087.jpg" group-title="드라마(다시보기)",100일의 거짓말 제14회 26/11/22
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/100일의 거짓말_제14회 26_11_22.m3u8
 #EXTINF:-1 tvg-name="사랑이 온다 제33회 26/11/22" tvg-logo="https://www.kdrama.pw/img/videos/200x285/51865.jpg" group-title="드라마(다시보기)",사랑이 온다 제33회 26/11/22
@@ -379,6 +379,8 @@ https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/들쥐_최종회
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/한반도-격동의 남과 북_제5회 26_08_25.m3u8
 #EXTINF:-1 tvg-name="오싹한 연애 최종회 26/08/23" tvg-logo="https://www.kdrama.pw/img/videos/200x285/51817.jpg" group-title="드라마(다시보기)",오싹한 연애 최종회 26/08/23
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/오싹한 연애_최종회 26_08_23.m3u8
+#EXTINF:-1 tvg-name="문무 제4회 26/11/22" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52223.jpg" group-title="드라마(다시보기)",문무 제4회 26/11/22
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/문무_제4회 26_11_22.m3u8
 #EXTINF:-1 tvg-name="라이어 제8회 26/11/22" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52241.jpg" group-title="드라마(다시보기)",라이어 제8회 26/11/22
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/라이어_제8회 26_11_22.m3u8
 #EXTINF:-1 tvg-name="굿파트너2 제2회 26/11/21" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52226.jpg" group-title="드라마(다시보기)",굿파트너2 제2회 26/11/21
@@ -415,8 +417,6 @@ https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/유일무이 로
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/밑도 끝도 없이, 너다_제9회 26_11_21.m3u8
 #EXTINF:-1 tvg-name="파이널 테이블 제9회 26/11/21" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52165.jpg" group-title="드라마(다시보기)",파이널 테이블 제9회 26/11/21
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/파이널 테이블_제9회 26_11_21.m3u8
-#EXTINF:-1 tvg-name="문무 제3회 26/11/21" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52223.jpg" group-title="드라마(다시보기)",문무 제3회 26/11/21
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/문무_제3회 26_11_21.m3u8
 #EXTINF:-1 tvg-name="100일의 거짓말 제13회 26/11/21" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52087.jpg" group-title="드라마(다시보기)",100일의 거짓말 제13회 26/11/21
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/100일의 거짓말_제13회 26_11_21.m3u8
 #EXTINF:-1 tvg-name="사랑이 온다 제32회 26/11/21" tvg-logo="https://www.kdrama.pw/img/videos/200x285/51865.jpg" group-title="드라마(다시보기)",사랑이 온다 제32회 26/11/21

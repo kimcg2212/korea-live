@@ -3,18 +3,34 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 #EXTVLCOPT:http-cookie=kbs1_replace_cookie
 http://43.164.132.11/kakaotv/get_channel.php?channel=kbs1
+#EXTINF:-1 tvg-name="KBS1-02" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/KBS1.png" group-title="한국-생방송",KBS1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
+#EXTVLCOPT:http-cookie=kbs1_replace_cookie
+http://141.164.53.195/live/get_channel.php?channel=kbs1
 #EXTINF:-1 tvg-name="KBS2" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/KBS2.png" group-title="한국-생방송",KBS2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 #EXTVLCOPT:http-cookie=kbs2_replace_cookie
 http://43.164.132.11/kakaotv/get_channel.php?channel=kbs2
+#EXTINF:-1 tvg-name="KBS2-02" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/KBS2.png" group-title="한국-생방송",KBS2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
+#EXTVLCOPT:http-cookie=kbs2_replace_cookie
+http://141.164.53.195/live/get_channel.php?channel=kbs2
 #EXTINF:-1 tvg-name="SBS" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/SBS.png" group-title="한국-생방송",SBS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 #EXTVLCOPT:http-cookie=wave_sbs_cookie
 http://43.164.132.11/kakaotv/get_channel.php?channel=sbs
+#EXTINF:-1 tvg-name="SBS-02" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/SBS.png" group-title="한국-생방송",SBS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
+#EXTVLCOPT:http-cookie=wave_sbs_cookie
+http://141.164.53.195/live/get_channel.php?channel=sbs
 #EXTINF:-1 tvg-name="MBC" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/MBC.png" group-title="한국-생방송",MBC
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 #EXTVLCOPT:http-cookie=mbc_replace_cookie
 http://43.164.132.11/kakaotv/get_channel.php?channel=mbc
+#EXTINF:-1 tvg-name="MBC-02" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/MBC.png" group-title="한국-생방송",MBC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
+#EXTVLCOPT:http-cookie=mbc_replace_cookie
+http://141.164.53.195/live/get_channel.php?channel=mbc
 #EXTINF:-1 tvg-name="KBSWorld" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/KBSWORLD.jpg" group-title="한국-생방송",KBSWorld
 http://koreatv.dothome.co.kr/kbsworld.php
 #EXTINF:-1 tvg-name="KBSStory" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/KBSStory.png" group-title="한국-생방송",KBSStory
@@ -153,94 +169,6 @@ https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_262_03C4258B.m3u8
 https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_261_3638405F.m3u8
 #EXTINF:-1 tvg-name="백반기행" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/%EB%B0%B1%EB%B0%98%EA%B8%B0%ED%96%89.png" group-title="한국-생방송",백반기행
 https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_269_96C359FF.m3u8
-#EXTINF:-1 tvg-name="EBS2" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/EBS2.png" group-title="한국-생방송",EBS2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-#EXTVLCOPT:http-cookie=Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMkkvMDAwMDAwMEUwNy8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTE5NzA3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=K8~2nK0CSzWjlX1-X00TUiMD382wXuJDBL~WCfzLD1D3Y0Bj8nxQBBooIrZ6~y1kQRFL~YaMKk55H2Zy7PMRhlPCrNgtaQ06dBEIIREBcrInpYHvmr8nakSnBhpR8UTow0YMzNolU3khIp7uHWXAwM-FlbmoYF9F0zPfY8V6tWg_; Key-Pair-Id=pub_wavve.skcdn.net
-https://skbcdn-aws-live.cdn.wavve.com/live/2I/0000000E07/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8
-#EXTINF:-1 tvg-name="MBCDrama" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/MBCDrama.png" group-title="한국-생방송",MBCDrama
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-#EXTVLCOPT:http-cookie=Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwME0wMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTE5NzM3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=Ig6QLNjAOEFHSdElGnDkCcxLa1K1O4B0~gTOUIz1HKs2DRR8Ni6T~bxZrwdbEgfSOyoLwi3H8VTWX-iViv1RFQKa51Tb3fGXgp58-rPwYGRTaZ6Xx8w7URcbt4mC3tWpCreDrfKDVzSufBzEzb9ZTayFvFu0BsPMWfliHS7gh2I_; Key-Pair-Id=pub_wavve.skcdn.net
-https://skbcdn-aws-live.cdn.wavve.com/live/55/0000000M02/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8
-#EXTINF:-1 tvg-name="MBCEvery1" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/MBCEvery1.jpg" group-title="한국-생방송",MBCEvery1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-#EXTVLCOPT:http-cookie=Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwME0wMy8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTE5NzQwfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=B3PiV3wMlM01pWEsaMT4afRx3mBybM5SQjZtF~ISVzx7ESDZzhQs58dZN9e7NsWdctnOmhVdRlCaN7JUWLdVNxgxSd~zyn9sjhDgnoeyYK1ml369BR~dHU-ttDEwBQXioRGR4R41ox0rGOSqtifyKocXm~I3tOUMg6uRPRfy2yI_; Key-Pair-Id=pub_wavve.skcdn.net
-https://skbcdn-aws-live.cdn.wavve.com/live/55/0000000M03/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8
-#EXTINF:-1 tvg-name="MBCM" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/MBCM.png" group-title="한국-생방송",MBCM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-#EXTVLCOPT:http-cookie=Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwME0wNi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTE5NzQyfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=I0GWxmDvc4CsRpeHpGfwLdv9Fw0BGQfuS3DJuHsLg~4HtUYzPVK-~VeKjLdsKDjO4wltpIW9HtXzeopfO1s4Ko28w~-kaHvA4cTBRYteQDqufq0bkWfl17HLyXgPgSKD9KM6n~meqxn32wk7n-oUkVrF0JmwvyBzkX8BBUL~Hbg_; Key-Pair-Id=pub_wavve.skcdn.net
-https://skbcdn-aws-live.cdn.wavve.com/live/55/0000000M06/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8
-#EXTINF:-1 tvg-name="MBCON" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/MBCON.png" group-title="한국-생방송",MBCON
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-#EXTVLCOPT:http-cookie=Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwME0xNC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTE5NzQ0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=O5oEy3v0aSTAj9IoMmqfo6Nz93UtpH45LrU6HN3MKRvIxSV1SZUWtjWkKNe3zFfAtY8tydKz3XjvGVJkYXJhcwAYVBFkKzE~-DRQJYxPCPS8WzdvyXUQ1BRJbPPi8hC0g6cG5SyYF113EAWv8wWTLTEx6XMwcp-vxfwsSFeqYjI_; Key-Pair-Id=pub_wavve.skcdn.net
-https://skbcdn-aws-live.cdn.wavve.com/live/55/0000000M14/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8
-#EXTINF:-1 tvg-name="TheKPop" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/Thekpop.jpg" group-title="한국-생방송",TheKPop
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-#EXTVLCOPT:http-cookie=Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNUwvMDAwMDAwMFMxNC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTE5NzUxfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=Rpfh0ofoJpWYrTKDl6QkU0ElP-KQBV360BwpJF1SoerWyRKtMND5enaim-ZMJRvczAN-CIWH7pg0nvMfTXxZ0VAzDng6S7fpBkS3bydYd53Zc9eq68remWsATpWsBjefPLdQ9VrjfK6nDxUia44fLJlI7NWvQR-9cn3qTPX6gN4_; Key-Pair-Id=pub_wavve.skcdn.net
-https://skbcdn-aws-live.cdn.wavve.com/live/5L/0000000S14/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8
-#EXTINF:-1 tvg-name="K-STAR" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/Kstar.png" group-title="한국-생방송",K-STAR
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-#EXTVLCOPT:http-cookie=Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNDAvMDAwMDBGNjMwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTE5NzU0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=Y7G9H~oLHQeSd774m29v34SygrCL7c37qp~PStaT5cL04Ft3fRmKXqm7DRfc6PwTkrrEI1dR5Yx-Q2N6boRl199iO67EfArFc9K9~j0wmefjJhVuXT07hkM~BR6DN2vKIO8AWEj2XGefAOff5Y~BxuyY8p4skX1yEpmM1p2DO~c_; Key-Pair-Id=pub_wavve.skcdn.net
-https://skbcdn-aws-live.cdn.wavve.com/live/40/00000F6301/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8
-#EXTINF:-1 tvg-name="EBS 키즈" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/EBSKids.png" group-title="한국-생방송",EBS 키즈
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-#EXTVLCOPT:http-cookie=Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMkkvMDAwMDAwMEUwNS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTE5NzYxfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=h55YxwGi33eCE~MdOuD9nnIW4Xjqy2VHsVByCw~1LKmcShust31u~xm9hY8LkybfPq8nqy7I77dKDsreFKyVwJJGep~B7G6tNA6XvMYBDOpADNMTZsBd90GwuLJFeYHaAgAsH8cwvpvgDqr8iDll-5Trqv86Qa3kw~O9P6kQnuM_; Key-Pair-Id=pub_wavve.skcdn.net
-https://skbcdn-aws-live.cdn.wavve.com/live/2I/0000000E05/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8
-#EXTINF:-1 tvg-name="ANIONE" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/Anione.png" group-title="한국-생방송",ANIONE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-#EXTVLCOPT:http-cookie=Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNkYvMDAwMDBDNDQwMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTE5NzYzfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=izHw14GP0RC7CBZuq7bnOj01HN-gsXsDrxpbkna1sC2XtPQNAgcTrksqa9yCDx-9rmxG3fRipYxoyHi4hQHOZzyiMQn3xfuPoDAaie6zjMOxJINUdWBRAXOCZ19jJnczPMwOJsSzRQh-49jYMMCEjqaiE7K~7byJuuqqQsdtmLk_; Key-Pair-Id=pub_wavve.skcdn.net
-https://skbcdn-aws-live.cdn.wavve.com/live/6F/00000C4402/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8
-#EXTINF:-1 tvg-name="브라보키즈" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/bravokids.png" group-title="한국-생방송",브라보키즈
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-#EXTVLCOPT:http-cookie=Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMTEvMDAwMDBDNjgwMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTE5NzY2fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=kvMmJ9h0uZRf5Kv-tp90eXAdRT7cimC9JpUTJE1DxkxLkORI3WofGnfQIZEl3gPvJfpk-gdPEeGEzCP8ieDE2nbFebohGmzSCEXFkYKvqeeTV3QJQg3HVCyv9J6GkzHZskv8KJbsQ4nOHmT9vTCOcR7HMBT7Fhrw5jFuw8nm9jk_; Key-Pair-Id=pub_wavve.skcdn.net
-https://skbcdn-aws-live.cdn.wavve.com/live/11/00000C6802/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8
-#EXTINF:-1 tvg-name="CARTOONITO" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/CARTOONITO.png" group-title="한국-생방송",CARTOONITO
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-#EXTVLCOPT:http-cookie=Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvSEwvMDAwMDBKMjgwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTE5NzY4fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=WosNrSrNFs4PCSUrk2CP7OMCzYzbUTLz3BHkaAsbVw~M3uTyCPZ6sFZmAtWicqWdsiBNdTBhCzZLGm34A7RBRiD-qFF39Mjn~XFJEwldk46KB1h7geM-E28GkG7tv~xiFm3rwOjIEABb9u6uw71Px-k5vozFmbsHwifhbET9X7A_; Key-Pair-Id=pub_wavve.skcdn.net
-https://skbcdn-aws-live.cdn.wavve.com/live/HL/00000J2801/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8
-#EXTINF:-1 tvg-name="SBSBiz" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/SBSBiz.png" group-title="한국-생방송",SBSBiz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-#EXTVLCOPT:http-cookie=Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNUwvMDAwMDAwMFMwNi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTE5NzcwfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=G0AzHED5zE15FATI2~lK2wsz6s4wRgghj3MiC71bQfCmYPJJCo5cdj2PHlUFNchxCWKQKMZ8CAqFn6iwYhj4N-Yz2b~WK2ENDIJzB7Z7PNfi2pBFYO31~GO~MNXi0441wYYBLrW22gsVFG5FXAnrTtKIW7ifiFBJc03V0IWLbmw_; Key-Pair-Id=pub_wavve.skcdn.net
-https://skbcdn-aws-live.cdn.wavve.com/live/5L/0000000S06/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8
-#EXTINF:-1 tvg-name="매일경제TV" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/%EB%A7%A4%EC%9D%BC%EA%B2%BD%EC%A0%9CTV.png" group-title="한국-생방송",매일경제TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-#EXTVLCOPT:http-cookie=Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjEvMDAwMDBGMjAwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTE5NzczfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=qzp7FbDs37jIOgTn71oHYHmf5kwG83ew5ziv7aCrLpuc7XCJ0IGEURunV90E40dW1GmGRxyBH5JjmLS-SEPaYWnfbM4tz5IrhXewOu~RtJFaobreC1K~QNDsUAbx8wGDeJ~lVEzyhcFvttdznT7itTQPzYGwPE9NtQVX9iqTA7k_; Key-Pair-Id=pub_wavve.skcdn.net
-https://skbcdn-aws-live.cdn.wavve.com/live/61/00000F2001/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8
-#EXTINF:-1 tvg-name="한국경제TV" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9CTV.png" group-title="한국-생방송",한국경제TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-#EXTVLCOPT:http-cookie=Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMzMvMDAwMDBGMjEwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTE5Nzc1fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=H5Ac7v1RFY5qCiX~OoaCG1IipIiteQp4Hqqglf2wcDGlYD30Fx0m4-JRvHCMvHG7x-QU8RyrwkWYtVXxU0xWTa2gUhD1HKBwHBDTF12x1rnZKbHQfrk1fPEnbsjoDbCIsbf60K~WlKIq-XvbyBhr7WdnUvU3NOcsw8LYE~GORSc_; Key-Pair-Id=pub_wavve.skcdn.net
-https://skbcdn-aws-live.cdn.wavve.com/live/33/00000F2101/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8
-#EXTINF:-1 tvg-name="머니투데이방송" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/%EB%A8%B8%EB%8B%88%ED%88%AC%EB%8D%B0%EC%9D%B4%EB%B0%A9%EC%86%A1.jpg" group-title="한국-생방송",머니투데이방송
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-#EXTVLCOPT:http-cookie=Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNkYvMDAwMDBDNDQwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTE5Nzc3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=X7uiJ-xwkNOH7CV~lHuklHEQwMz0-9y654DCrNMBZd2aa2DMT60UhwpdHeZHfcCUQ~mSixE8QYaM20t06sIzklLs5srtnA16I4xsLVgaDvb6kBawA9BWRUSh6iModiPBNa5YzRdORcSWzVzkTojeYW99tfwk0lQ0b2gN65GieVg_; Key-Pair-Id=pub_wavve.skcdn.net
-https://skbcdn-aws-live.cdn.wavve.com/live/6F/00000C4401/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8
-#EXTINF:-1 tvg-name="현대홈쇼핑" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/%ED%98%84%EB%8C%80%ED%99%88%EC%87%BC%ED%95%91.png" group-title="한국-생방송",현대홈쇼핑
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-#EXTVLCOPT:http-cookie=Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjQvMDAwMDBDNDEwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTE5NzgwfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=e0NKLFh2v4vb7Yfa-o8pe1DGp1P86tcqy1RoIC16IaXpm9ERHi1GG2PNwtE98pVlneS0c9ws6PT-LXGE7GDSRfOMmIz-m4qekBHpHpMt2UFIGPVRIDoO2zcUFUys1wSR7aaW3-pT0XoTI5OYyr4o6GSzNgQNYfeDrd8xYfvOMUw_; Key-Pair-Id=pub_wavve.skcdn.net
-https://skbcdn-aws-live.cdn.wavve.com/live/64/00000C4101/SDR_AVC-HD_ABR-TS-KO-221026000000.m3u8
-#EXTINF:-1 tvg-name="롯데홈쇼핑" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/%EB%A1%AF%EB%8D%B0%ED%99%88%EC%87%BC%ED%95%91.png" group-title="한국-생방송",롯데홈쇼핑
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-#EXTVLCOPT:http-cookie=Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjYvMDAwMDBDNTYwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTE5NzgyfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=q56q1mnwIon~i1vJ8bSljXv93yA3l7KjyJSgtunLSbjYv1VDSoDEFQdWjX0P8E-tv~YHXpZB5MIZeaN~K5TmVZg5XAnH-Kz6btJ4sm0yVxLDG-mNlc9qMA3detZUtsLAQKzhxEQm5aJZlTGmhMtfN4iOssfV8mxeJvJRhjGhhkA_; Key-Pair-Id=pub_wavve.skcdn.net
-https://skbcdn-aws-live.cdn.wavve.com/live/66/00000C5601/SDR_AVC-HD_ABR-TS-KO-221026000000.m3u8
-#EXTINF:-1 tvg-name="GS SHOP" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/GS%20SHOP.png" group-title="한국-생방송",GS SHOP
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-#EXTVLCOPT:http-cookie=Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjMvMDAwMDBDNDIwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTE5Nzg1fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=C2Kk2F2xq1FKQtUQUZyGz5YZl-TRItK7lt1Q4kvt5t0qzqHqJELg7u9enEcsK~IREona~Wk1AiTdBM1dLs9PVE5w8vTei0R7JWTPjaGfgcJ78peEE-jwM7I8RBxc7u0SqTOpLtrMt2iPnDtnEWr8vovglZjkp1OaIjkvoh3RI2k_; Key-Pair-Id=pub_wavve.skcdn.net
-https://skbcdn-aws-live.cdn.wavve.com/live/63/00000C4201/SDR_AVC-HD_ABR-TS-KO-221026000000.m3u8
-#EXTINF:-1 tvg-name="NS홈쇼핑" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/NS%ED%99%88%EC%87%BC%ED%95%91.png" group-title="한국-생방송",NS홈쇼핑
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-#EXTVLCOPT:http-cookie=Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjUvMDAwMDBDODMwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTE5Nzg3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=Y2egDyo0UvKmTXbFc2h~AirN-jPkh8tEWeRUhzjrLmkPPglLERdqEim97MEcOx7WvanF-GyCOE29AFBmOrKxzeGB8qOUGhcvTb01CrA2SfdOE9R4XKwKQtPs6XpcRUc2153EFiGYiUq0xE5Spu5NHhoZKDhrmm4SMAS7MjGXzqU_; Key-Pair-Id=pub_wavve.skcdn.net
-https://skbcdn-aws-live.cdn.wavve.com/live/65/00000C8301/SDR_AVC-FHD_ABR-TS-KO-221026000000.m3u8
-#EXTINF:-1 tvg-name="1박 2일" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/1%EB%B0%95%202%EC%9D%BC.png" group-title="한국-생방송",1박 2일
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-#EXTVLCOPT:http-cookie=Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNFkvMDAwMDAwMEsxNS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTE5NzkyfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=jhTH5n3IGTgvuDfxx8FOYG2BEkmRSFv2qLkOkdS4ucG85E7UJwLKYAp9RvfFKZOO8KdF~rJSuIxjHcCex~fwHX3jay2unSC1tex8xh2fb1CfM9yxebjeUZYaQ13ydq-5Xtu1QEBCoLJ48APcF2rufcXllfZa9cnojerz6KIe2uI_; Key-Pair-Id=pub_wavve.skcdn.net
-https://skbcdn-aws-live.cdn.wavve.com/live/4Y/0000000K15/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8
-#EXTINF:-1 tvg-name="라디오스타" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/%EB%9D%BC%EB%94%94%EC%98%A4%EC%8A%A4%ED%83%80.png" group-title="한국-생방송",라디오스타
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-#EXTVLCOPT:http-cookie=Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwME0xMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTE5Nzk0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=A1xtzCqLe7S6zeDLxerl3KSPRfpaqpT5ZIY5Z8jiYUj~G8Ix2UzN9HhCjTWhbmfFc7bKTrF-RmzDABx8y5UWkC23blfQBtJwIDbbHKr0jmkOdlVh9LsVPbCBNumC65Da98xwKRLE2A0vC5E9dq2qYDP6-dI6M52IyAfrOqbL~sc_; Key-Pair-Id=pub_wavve.skcdn.net
-https://skbcdn-aws-live.cdn.wavve.com/live/55/0000000M12/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8
-#EXTINF:-1 tvg-name="나 혼자 산다" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/%EB%82%98%20%ED%98%BC%EC%9E%90%20%EC%82%B0%EB%8B%A4.png" group-title="한국-생방송",나 혼자 산다
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-#EXTVLCOPT:http-cookie=Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwMFBNMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk2NTE5Nzk2fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__; Signature=WFK5TBEaPraiI9zeLBTjkFGbx~23Y5Mvb8YD3OM8tDijtYOkV-KhTZ5TWK9f~T7Csmd1N3~fzx8XqQiL~0C6BXYTSWy0laIiowfPDeUQ4OlFhyfdJx3cPhfPyRJI73nHZgIXu1v5rn0Ru4DtkfTLA1oSgF9dEPiIpuh1Unuc9xo_; Key-Pair-Id=pub_wavve.skcdn.net
-https://skbcdn-aws-live.cdn.wavve.com/live/55/0000000PM2/SDR_AVC-SD_ABR-TS-KO-221026000000.m3u8
 #EXTINF:-1 tvg-name="KBS-테스트" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/KBS1.png" group-title="생방송-테스트",KBS -테스트
 http://43.164.132.11/kakaotv/get_channel.php?channel=kbs1
 #EXTINF:-1 tvg-name="KBS2-테스트" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/KBS2.png" group-title="생방송-테스트",KBS2 -테스트
@@ -351,6 +279,8 @@ https://srs.iyb983.cn/video/CYS/index.m3u8
 https://srs.iyb983.cn/video/ybtv1/index.m3u8
 #EXTINF:-1 tvg-name="YBTV-2 汉语综合频道" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/YBTV-2%E6%B1%89%E8%AF%AD.png" group-title="연변방송",YBTV-2
 https://srs.iyb983.cn/video/ybtv2/index.m3u8
+#EXTINF:-1 tvg-name="라이어 제11회 26/12/05" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52241.jpg" group-title="드라마(다시보기)",라이어 제11회 26/12/05
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/라이어_제11회 26_12_05.m3u8
 #EXTINF:-1 tvg-name="굿파트너2 제5회 26/12/04" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52226.jpg" group-title="드라마(다시보기)",굿파트너2 제5회 26/12/04
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/굿파트너2_제5회 26_12_04.m3u8
 #EXTINF:-1 tvg-name="욕망의 덫 제72회 26/12/04" tvg-logo="https://www.kdrama.pw/img/videos/200x285/51899.jpg" group-title="드라마(다시보기)",욕망의 덫 제72회 26/12/04
@@ -383,8 +313,6 @@ https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/파이널 테이
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/문무_제6회 26_11_29.m3u8
 #EXTINF:-1 tvg-name="사랑이 온다 제35회 26/11/29" tvg-logo="https://www.kdrama.pw/img/videos/200x285/51865.jpg" group-title="드라마(다시보기)",사랑이 온다 제35회 26/11/29
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/사랑이 온다_제35회 26_11_29.m3u8
-#EXTINF:-1 tvg-name="라이어 제10회 26/11/29" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52241.jpg" group-title="드라마(다시보기)",라이어 제10회 26/11/29
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/라이어_제10회 26_11_29.m3u8
 #EXTINF:-1 tvg-name="반지의 제왕: 힘의 반지 시즌3 최종회 26/11/25" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52275.jpg" group-title="드라마(다시보기)",반지의 제왕: 힘의 반지 시즌3 최종회 26/11/25
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/반지의 제왕_ 힘의 반지 시즌3_최종회 26_11_25.m3u8
 #EXTINF:-1 tvg-name="재혼 황후 최종회 26/11/25" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52248.jpg" group-title="드라마(다시보기)",재혼 황후 최종회 26/11/25
@@ -451,6 +379,8 @@ https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/들쥐_최종회
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/한반도-격동의 남과 북_제5회 26_08_25.m3u8
 #EXTINF:-1 tvg-name="오싹한 연애 최종회 26/08/23" tvg-logo="https://www.kdrama.pw/img/videos/200x285/51817.jpg" group-title="드라마(다시보기)",오싹한 연애 최종회 26/08/23
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/오싹한 연애_최종회 26_08_23.m3u8
+#EXTINF:-1 tvg-name="라이어 제10회 26/11/29" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52241.jpg" group-title="드라마(다시보기)",라이어 제10회 26/11/29
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/라이어_제10회 26_11_29.m3u8
 #EXTINF:-1 tvg-name="굿파트너2 제4회 26/11/28" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52226.jpg" group-title="드라마(다시보기)",굿파트너2 제4회 26/11/28
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/굿파트너2_제4회 26_11_28.m3u8
 #EXTINF:-1 tvg-name="욕망의 덫 제71회 26/12/03" tvg-logo="https://www.kdrama.pw/img/videos/200x285/51899.jpg" group-title="드라마(다시보기)",욕망의 덫 제71회 26/12/03
@@ -483,8 +413,6 @@ https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/파이널 테이
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/문무_제5회 26_11_28.m3u8
 #EXTINF:-1 tvg-name="사랑이 온다 제34회 26/11/28" tvg-logo="https://www.kdrama.pw/img/videos/200x285/51865.jpg" group-title="드라마(다시보기)",사랑이 온다 제34회 26/11/28
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/사랑이 온다_제34회 26_11_28.m3u8
-#EXTINF:-1 tvg-name="라이어 제9회 26/11/28" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52241.jpg" group-title="드라마(다시보기)",라이어 제9회 26/11/28
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/라이어_제9회 26_11_28.m3u8
 #EXTINF:-1 tvg-name="반지의 제왕: 힘의 반지 시즌3 제7회 26/11/25" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52275.jpg" group-title="드라마(다시보기)",반지의 제왕: 힘의 반지 시즌3 제7회 26/11/25
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/반지의 제왕_ 힘의 반지 시즌3_제7회 26_11_25.m3u8
 #EXTINF:-1 tvg-name="재혼 황후 제9회 26/11/25" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52248.jpg" group-title="드라마(다시보기)",재혼 황후 제9회 26/11/25
@@ -549,6 +477,8 @@ https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/들쥐_제9회 2
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/한반도-격동의 남과 북_제4회 26_08_18.m3u8
 #EXTINF:-1 tvg-name="오싹한 연애 제11회 26/08/22" tvg-logo="https://www.kdrama.pw/img/videos/200x285/51817.jpg" group-title="드라마(다시보기)",오싹한 연애 제11회 26/08/22
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/오싹한 연애_제11회 26_08_22.m3u8
+#EXTINF:-1 tvg-name="깡촌캉스2 제3회 26/12/05" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52309.jpg" group-title="예능(다시보기)",깡촌캉스2 제3회 26/12/05
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/깡촌캉스2_제3회 26_12_05.m3u8
 #EXTINF:-1 tvg-name="금타는 금요일 제47회 26/11/28" tvg-logo="https://www.kdrama.pw/img/videos/200x285/51220.jpg" group-title="예능(다시보기)",금타는 금요일 제47회 26/11/28
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/금타는 금요일_제47회 26_11_28.m3u8
 #EXTINF:-1 tvg-name="무엇이든 해줄지니 - 비서진 제13회 26/12/05" tvg-logo="https://www.kdrama.pw/img/videos/200x285/51979.jpg" group-title="예능(다시보기)",무엇이든 해줄지니 - 비서진 제13회 26/12/05
@@ -737,8 +667,6 @@ https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/불후의 명곡
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/강철지구_제104회 26_11_28.m3u8
 #EXTINF:-1 tvg-name="놀라운 토요일 제450회 26/11/28" tvg-logo="https://www.kdrama.pw/img/videos/200x285/40131.jpg" group-title="예능(다시보기)",놀라운 토요일 제450회 26/11/28
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/놀라운 토요일_제450회 26_11_28.m3u8
-#EXTINF:-1 tvg-name="깡촌캉스2 제2회 26/11/28" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52309.jpg" group-title="예능(다시보기)",깡촌캉스2 제2회 26/11/28
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/깡촌캉스2_제2회 26_11_28.m3u8
 #EXTINF:-1 tvg-name="47회 청룡영화상 제2회 26/11/25" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52328.jpg" group-title="예능(다시보기)",47회 청룡영화상 제2회 26/11/25
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/47회 청룡영화상_제2회 26_11_25.m3u8
 #EXTINF:-1 tvg-name="IDOL'S TABLE (아이돌스 테이블) 제8회 26/11/25" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52127.jpg" group-title="예능(다시보기)",IDOL'S TABLE (아이돌스 테이블) 제8회 26/11/25
@@ -749,6 +677,8 @@ https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/데블스 플랜
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/상남자의 여행법 in 마나도_제4회 26_11_25.m3u8
 #EXTINF:-1 tvg-name="ENA 케이팝업 차트쇼 제26회 26/11/24" tvg-logo="https://www.kdrama.pw/img/videos/200x285/50358.jpg" group-title="예능(다시보기)",ENA 케이팝업 차트쇼 제26회 26/11/24
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/ENA 케이팝업 차트쇼_제26회 26_11_24.m3u8
+#EXTINF:-1 tvg-name="깡촌캉스2 제2회 26/11/28" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52309.jpg" group-title="예능(다시보기)",깡촌캉스2 제2회 26/11/28
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/깡촌캉스2_제2회 26_11_28.m3u8
 #EXTINF:-1 tvg-name="금타는 금요일 제46회 26/11/21" tvg-logo="https://www.kdrama.pw/img/videos/200x285/51220.jpg" group-title="예능(다시보기)",금타는 금요일 제46회 26/11/21
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/금타는 금요일_제46회 26_11_21.m3u8
 #EXTINF:-1 tvg-name="무엇이든 해줄지니 - 비서진 제12회 26/11/28" tvg-logo="https://www.kdrama.pw/img/videos/200x285/51979.jpg" group-title="예능(다시보기)",무엇이든 해줄지니 - 비서진 제12회 26/11/28
@@ -931,8 +861,6 @@ https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/불후의 명곡
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/강철지구_제103회 26_11_21.m3u8
 #EXTINF:-1 tvg-name="놀라운 토요일 제449회 26/11/21" tvg-logo="https://www.kdrama.pw/img/videos/200x285/40131.jpg" group-title="예능(다시보기)",놀라운 토요일 제449회 26/11/21
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/놀라운 토요일_제449회 26_11_21.m3u8
-#EXTINF:-1 tvg-name="깡촌캉스2 제1회 26/11/21" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52309.jpg" group-title="예능(다시보기)",깡촌캉스2 제1회 26/11/21
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/깡촌캉스2_제1회 26_11_21.m3u8
 #EXTINF:-1 tvg-name="47회 청룡영화상 제1회 26/11/25" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52328.jpg" group-title="예능(다시보기)",47회 청룡영화상 제1회 26/11/25
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/47회 청룡영화상_제1회 26_11_25.m3u8
 #EXTINF:-1 tvg-name="IDOL'S TABLE (아이돌스 테이블) 제7회 26/11/18" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52127.jpg" group-title="예능(다시보기)",IDOL'S TABLE (아이돌스 테이블) 제7회 26/11/18
@@ -943,6 +871,8 @@ https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/데블스 플랜
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/상남자의 여행법 in 마나도_제3회 26_11_18.m3u8
 #EXTINF:-1 tvg-name="ENA 케이팝업 차트쇼 제25회 26/10/27" tvg-logo="https://www.kdrama.pw/img/videos/200x285/50358.jpg" group-title="예능(다시보기)",ENA 케이팝업 차트쇼 제25회 26/10/27
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/ENA 케이팝업 차트쇼_제25회 26_10_27.m3u8
+#EXTINF:-1 tvg-name="오디세우스의 귀환 본편" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52360.jpg" group-title="영화",오디세우스의 귀환 본편
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/오디세우스의 귀환_본편.m3u8
 #EXTINF:-1 tvg-name="가방을 든 남자 본편" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52352.jpg" group-title="영화",가방을 든 남자 본편
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/가방을 든 남자_본편.m3u8
 #EXTINF:-1 tvg-name="더 웨이 본편" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52347.jpg" group-title="영화",더 웨이 본편
@@ -1141,8 +1071,6 @@ https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/뉴 뮤턴트_ �
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/왓 맨 원트_본편.m3u8
 #EXTINF:-1 tvg-name="라스트 하우스 본편" tvg-logo="https://www.kdrama.pw/img/videos/200x285/51942.jpg" group-title="영화",라스트 하우스 본편
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/라스트 하우스_본편.m3u8
-#EXTINF:-1 tvg-name="사랑이 지나간 자리 본편" tvg-logo="https://www.kdrama.pw/img/videos/200x285/51941.jpg" group-title="영화",사랑이 지나간 자리 본편
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/사랑이 지나간 자리_본편.m3u8
 #EXTINF:-1 tvg-name="데드 캠프  (모음) 6 본편" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52146.jpg" group-title="영화",데드 캠프  (모음) 6 본편
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/데드 캠프  (모음)_6 본편.m3u8
 #EXTINF:-1 tvg-name="CCTV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="📺央视频道",CCTV-1

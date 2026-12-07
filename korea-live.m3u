@@ -3,18 +3,34 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 #EXTVLCOPT:http-cookie=kbs1_replace_cookie
 http://43.164.132.11/kakaotv/get_channel.php?channel=kbs1
+#EXTINF:-1 tvg-name="KBS1-02" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/KBS1.png" group-title="한국-생방송",KBS1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
+#EXTVLCOPT:http-cookie=kbs1_replace_cookie
+http://141.164.53.195/live/get_channel.php?channel=kbs1
 #EXTINF:-1 tvg-name="KBS2" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/KBS2.png" group-title="한국-생방송",KBS2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 #EXTVLCOPT:http-cookie=kbs2_replace_cookie
 http://43.164.132.11/kakaotv/get_channel.php?channel=kbs2
+#EXTINF:-1 tvg-name="KBS2-02" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/KBS2.png" group-title="한국-생방송",KBS2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
+#EXTVLCOPT:http-cookie=kbs2_replace_cookie
+http://141.164.53.195/live/get_channel.php?channel=kbs2
 #EXTINF:-1 tvg-name="SBS" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/SBS.png" group-title="한국-생방송",SBS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 #EXTVLCOPT:http-cookie=wave_sbs_cookie
 http://43.164.132.11/kakaotv/get_channel.php?channel=sbs
+#EXTINF:-1 tvg-name="SBS-02" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/SBS.png" group-title="한국-생방송",SBS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
+#EXTVLCOPT:http-cookie=wave_sbs_cookie
+http://141.164.53.195/live/get_channel.php?channel=sbs
 #EXTINF:-1 tvg-name="MBC" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/MBC.png" group-title="한국-생방송",MBC
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 #EXTVLCOPT:http-cookie=mbc_replace_cookie
 http://43.164.132.11/kakaotv/get_channel.php?channel=mbc
+#EXTINF:-1 tvg-name="MBC-02" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/MBC.png" group-title="한국-생방송",MBC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
+#EXTVLCOPT:http-cookie=mbc_replace_cookie
+http://141.164.53.195/live/get_channel.php?channel=mbc
 #EXTINF:-1 tvg-name="KBSWorld" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/KBSWORLD.jpg" group-title="한국-생방송",KBSWorld
 http://koreatv.dothome.co.kr/kbsworld.php
 #EXTINF:-1 tvg-name="KBSStory" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/KBSStory.png" group-title="한국-생방송",KBSStory
@@ -549,6 +565,10 @@ https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/최애의 사원
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/지금 불륜이 문제가 아닙니다_제7회 26_08_28.m3u8
 #EXTINF:-1 tvg-name="들쥐 제9회 26/08/29" tvg-logo="https://www.kdrama.pw/img/videos/200x285/51980.jpg" group-title="드라마(다시보기)",들쥐 제9회 26/08/29
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/들쥐_제9회 26_08_29.m3u8
+#EXTINF:-1 tvg-name="미드나잇 러브송 제1회 26/12/07" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52369.jpg" group-title="예능(다시보기)",미드나잇 러브송 제1회 26/12/07
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/미드나잇 러브송_제1회 26_12_07.m3u8
+#EXTINF:-1 tvg-name="형수다3(형사들의 수다) 제2회 26/12/07" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52271.jpg" group-title="예능(다시보기)",형수다3(형사들의 수다) 제2회 26/12/07
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/형수다3(형사들의 수다)_제2회 26_12_07.m3u8
 #EXTINF:-1 tvg-name="인생이 영화 제58회 26/12/06" tvg-logo="https://www.kdrama.pw/img/videos/200x285/50520.jpg" group-title="예능(다시보기)",인생이 영화 제58회 26/12/06
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/인생이 영화_제58회 26_12_06.m3u8
 #EXTINF:-1 tvg-name="미운 우리 새끼 제526회 26/12/06" tvg-logo="https://www.kdrama.pw/img/videos/200x285/36354.jpg" group-title="예능(다시보기)",미운 우리 새끼 제526회 26/12/06
@@ -745,10 +765,8 @@ https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/원더픽_제11�
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/무엇이든 물어보살_제378회 26_11_30.m3u8
 #EXTINF:-1 tvg-name="트롯 키친 달리는 디너쇼 최종회 26/11/29" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52098.jpg" group-title="예능(다시보기)",트롯 키친 달리는 디너쇼 최종회 26/11/29
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/트롯 키친 달리는 디너쇼_최종회 26_11_29.m3u8
-#EXTINF:-1 tvg-name="이현우의 체크인 콘서트 최종회 26/11/29" tvg-logo="https://www.kdrama.pw/img/videos/200x285/51996.jpg" group-title="예능(다시보기)",이현우의 체크인 콘서트 최종회 26/11/29
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/이현우의 체크인 콘서트_최종회 26_11_29.m3u8
-#EXTINF:-1 tvg-name="전지적 집착 시점 최종회 26/11/29" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52234.jpg" group-title="예능(다시보기)",전지적 집착 시점 최종회 26/11/29
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/전지적 집착 시점_최종회 26_11_29.m3u8
+#EXTINF:-1 tvg-name="형수다3(형사들의 수다) 제1회 26/11/08" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52271.jpg" group-title="예능(다시보기)",형수다3(형사들의 수다) 제1회 26/11/08
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/형수다3(형사들의 수다)_제1회 26_11_08.m3u8
 #EXTINF:-1 tvg-name="인생이 영화 제57회 26/11/29" tvg-logo="https://www.kdrama.pw/img/videos/200x285/50520.jpg" group-title="예능(다시보기)",인생이 영화 제57회 26/11/29
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/인생이 영화_제57회 26_11_29.m3u8
 #EXTINF:-1 tvg-name="미운 우리 새끼 제525회 26/11/29" tvg-logo="https://www.kdrama.pw/img/videos/200x285/36354.jpg" group-title="예능(다시보기)",미운 우리 새끼 제525회 26/11/29
@@ -933,10 +951,6 @@ https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/원더픽_제10�
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/무엇이든 물어보살_제377회 26_11_23.m3u8
 #EXTINF:-1 tvg-name="트롯 키친 달리는 디너쇼 제8회 26/11/29" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52098.jpg" group-title="예능(다시보기)",트롯 키친 달리는 디너쇼 제8회 26/11/29
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/트롯 키친 달리는 디너쇼_제8회 26_11_29.m3u8
-#EXTINF:-1 tvg-name="이현우의 체크인 콘서트 제12회 26/11/22" tvg-logo="https://www.kdrama.pw/img/videos/200x285/51996.jpg" group-title="예능(다시보기)",이현우의 체크인 콘서트 제12회 26/11/22
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/이현우의 체크인 콘서트_제12회 26_11_22.m3u8
-#EXTINF:-1 tvg-name="전지적 집착 시점 제3회 26/11/22" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52234.jpg" group-title="예능(다시보기)",전지적 집착 시점 제3회 26/11/22
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/전지적 집착 시점_제3회 26_11_22.m3u8
 #EXTINF:-1 tvg-name="더 갤러리스트 본편" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52366.jpg" group-title="영화",더 갤러리스트 본편
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/더 갤러리스트_본편.m3u8
 #EXTINF:-1 tvg-name="오디세우스의 귀환 본편" tvg-logo="https://www.kdrama.pw/img/videos/200x285/52360.jpg" group-title="영화",오디세우스의 귀환 본편

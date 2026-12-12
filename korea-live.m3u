@@ -4,8 +4,6 @@
 #EXTVLCOPT:http-cookie=kbs1_replace_cookie
 http://43.164.132.11/kakaotv/get_channel.php?channel=kbs1
 #EXTINF:-1 tvg-name="KBS1-02" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/KBS1.png" group-title="한국-생방송",KBS1
-#EXTVLCOPT:http-user-agent=ua=stagefright/1.2 (Linux;Android 13)
-#EXTVLCOPT:http-cookie=kbs1_replace_cookie
 http://141.164.53.195/live/get_channel.php?channel=kbs1
 #EXTINF:-1 tvg-name="KBS2" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/KBS2.png" group-title="한국-생방송",KBS2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36

@@ -37,3 +37,6 @@
 
 ```bash
 python convert.py
+git clone https://github.com/kimcg2212/korea-live.git
+cd korea-live
+python convert.py
